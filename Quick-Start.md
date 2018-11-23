@@ -8,7 +8,7 @@ devtools::install_github(c("flr/FLCore", "flr/FLFishery", "flr/mpb", "flr/kobe",
 devtools::install_github("lauriekell/mydas", subdir="pkgs/mydas")
 ```
 
-## Load Libraries
+# Load Libraries
 ```{r}
 library(plyr)
 library(reshape)
@@ -22,14 +22,15 @@ library(FLife)
 library(mydas)
 ```
 
-## Operating Model Conditioning
+# Operating Model Conditioning
 
+## Life history parameters
 Get fishbase database
 ```{r}
 load(url("https://github.com//fishnets//fishnets//blob//master//data//fishbase-web//fishbase-web.RData?raw=True"))
 ```
 
-Select turbot data
+Select turbot as case study
 ```{r}
 lh=subset(fb,species=="Psetta maxima")
 
