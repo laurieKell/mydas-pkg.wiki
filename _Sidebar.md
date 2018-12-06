@@ -1,6 +1,6 @@
 1: [Quick Start](https://github.com/laurieKell/mydas-pkg/wiki/1.-Quick-Start)
 
-2: [Data and Knowledge](https://github.com/laurieKell/mydas-pkg/wiki/2.-Observation-Error-Model)
+2: [Observation Error Model](https://github.com/laurieKell/mydas-pkg/wiki/2.-Observation-Error-Model)
 
 3: [Assessment Methods](https://github.com/laurieKell/mydas-pkg/wiki/3.-Assessment-Methods)
 
