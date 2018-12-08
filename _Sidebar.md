@@ -1,4 +1,4 @@
-1: [Operating Models](https://github.com/laurieKell/mydas-pkg/wiki/1.-Quick-Start)
+1: [Operating Models](https://github.com/laurieKell/mydas-pkg/wiki/1.-Operating-Models)
 
 2: [Observation Error Model](https://github.com/laurieKell/mydas-pkg/wiki/2.-Observation-Error-Model)
 
