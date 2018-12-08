@@ -1,6 +1,6 @@
 To follow these examples you will have to install a number of packages, either from CRAN or from [FLR](http://www.flr-project.org) where variety of packages and [tutorials](https://www.flr-project.org/doc/) are available.
 
-Install FLR from [https://www.flr-project.org/](www.flr-project.org/)
+Install FLR 
 ```{r}
 install.packages(c("FLCore","FLFishery","FLasher","FLBRP","mpb","FLife"), 
              repos="http://flr-project.org/R")
