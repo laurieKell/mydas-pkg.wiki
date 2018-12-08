@@ -38,7 +38,7 @@ library(mydas)
 library(ggplotFL)
 ```
 
-Plotting is done using `ggplot2` which provides a powerful alternative paradigm for creating both simple and complex plots in R using the ideas the [Grammar of Graphics](http://dx.doi.org/10.1007/978-3-642-21551-3_13). The idea of the grammar is to specify the individual building blocks of a plot and then to combine them to create the (graphic desired)[<http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html>].
+Plotting is done using `ggplot2` which provides a powerful alternative paradigm for creating both simple and complex plots in R using the ideas the [Grammar of Graphics](http://dx.doi.org/10.1007/978-3-642-21551-3_13). The idea of the grammar is to specify the individual building blocks of a plot and then to combine them to create the (graphic) [http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html] desired.
 
 The `ggplotFL` has default plots for the main `FLR` objects.
 
